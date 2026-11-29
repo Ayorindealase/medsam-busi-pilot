@@ -1,0 +1,27 @@
+{
+  "config": {
+    "accumulation": 4,
+    "epochs": 1,
+    "jitter": 10,
+    "lr": 0.0001,
+    "seed": 2026
+  },
+  "environment": {
+    "cuda": null,
+    "gpu": null,
+    "packages": {
+      "Pillow": "11.1.0",
+      "medsam": "0.0.1",
+      "numpy": "1.26.4",
+      "scikit-image": "0.25.2",
+      "torch": "2.5.1",
+      "torchvision": "0.20.1"
+    },
+    "python": "3.11.7"
+  },
+  "identity": {
+    "checkpoint_sha256": "34b34b78c1d18cb8c6bf84cf9c00e135d6d6c965699f3c0e31ef1bc9dcb5be74",
+    "manifest_sha256": "f3a89d5e77bd5ad2d833caaea6759cbe149532d680c681c7286f76d4668e8a4b",
+    "preprocess": "medsam-square-cubic-uint8-minmax-v1"
+  }
+}

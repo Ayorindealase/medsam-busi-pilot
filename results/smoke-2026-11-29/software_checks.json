@@ -1,0 +1,16 @@
+{
+  "date": "2026-11-29",
+  "source_commit": "e7e73378811f4837fa3f13b74bc9225869ca1611",
+  "pytest": {
+    "passed": 10,
+    "failed": 0,
+    "skipped": 0,
+    "seconds": 18.56
+  },
+  "dependency_check": "passed",
+  "full_random_vit_b_smoke": "passed",
+  "full_model_seconds": 4.97,
+  "cli_help": "passed",
+  "real_data_smoke": "passed",
+  "note": "Executed locally on macOS CPU; these are imported results, not a Colab execution."
+}

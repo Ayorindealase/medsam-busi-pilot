@@ -1,0 +1,40 @@
+{
+  "date": "2026-11-29",
+  "source_commit": "e7e73378811f4837fa3f13b74bc9225869ca1611",
+  "dataset_provenance": {
+    "dataset_url": "https://www.kaggle.com/datasets/aryashah2k/breast-ultrasound-images-dataset",
+    "archive_sha256": "7fffc86a517934da55021f66641d81383058d26a30adb0ffab3780ca7e52d57d",
+    "author_source_status": "HTTP 403 during access check",
+    "checkpoint_folder": "https://drive.google.com/drive/folders/1ETWmi4AiniJeWOt6HAsYgTjYv_fkgzoN",
+    "checkpoint_file_id": "1UAmWL88roYR7wKlnApw5Bcuzf2iQgk6_"
+  },
+  "checkpoint_sha256": "34b34b78c1d18cb8c6bf84cf9c00e135d6d6c965699f3c0e31ef1bc9dcb5be74",
+  "pilot_manifest_sha256": "f4f11a2c915e7eb91686b12a99b3fc699c67ecae720b9ea8ba90de6d1fb73860",
+  "smoke_manifest_sha256": "f3a89d5e77bd5ad2d833caaea6759cbe149532d680c681c7286f76d4668e8a4b",
+  "pilot_split_counts": {
+    "train": 210,
+    "test": 45,
+    "val": 45
+  },
+  "smoke_split_counts": {
+    "train": 14,
+    "val": 6
+  },
+  "all_smoke_images_from_pilot_training_split": true,
+  "environment": {
+    "python": "3.11.7",
+    "packages": {
+      "torch": "2.5.1",
+      "torchvision": "0.20.1",
+      "numpy": "1.26.4",
+      "Pillow": "11.1.0",
+      "scikit-image": "0.25.2",
+      "medsam": "0.0.1"
+    },
+    "cuda": null,
+    "gpu": null
+  },
+  "platform": "macOS-26.5.2-arm64-arm-64bit",
+  "status": "real-data smoke completed successfully; final 300-image experiment not run",
+  "cache_seconds": 92.59
+}

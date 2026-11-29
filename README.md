@@ -1,6 +1,6 @@
 # MedSAM on BUSI: 300-image Colab pilot
 
-A small-scale reproduction of the **box-prompted MedSAM workflow**, comparing pretrained MedSAM with decoder-only adaptation on BUSI. This is not a reproduction of the paper's large-scale training or reported performance. No BUSI performance results are claimed yet.
+A small-scale reproduction of the **box-prompted MedSAM workflow**, comparing pretrained MedSAM with decoder-only adaptation on BUSI. This is not a reproduction of the paper's large-scale training or reported performance. A [recorded 20-image real-data smoke test](results/smoke-2026-11-29/README.md) is available in the notebook. The full 300-image experiment has not yet been run; the small internal-validation scores do not establish model improvement.
 
 ## What this project does
 
