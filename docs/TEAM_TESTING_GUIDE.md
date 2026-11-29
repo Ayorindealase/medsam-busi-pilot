@@ -96,7 +96,7 @@ From the repository root:
 python -m pytest -q
 ```
 
-Expected result for this version: **10 passed**. A skipped official-decoder integration test means the MedSAM dependency is missing; it is not a complete pass. Send us the output if anything fails.
+Expected result for this version: **14 passed** (including four input-download safety checks). A skipped official-decoder integration test means the MedSAM dependency is missing; it is not a complete pass. Send us the output if anything fails.
 
 For an additional full-model check:
 
