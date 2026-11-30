@@ -230,6 +230,8 @@ A useful report starts: “I tested commit ___ on ___ using CPU/GPU ___. Softwar
 
 **`No module named medsam_busi` or `segment_anything`:** activate the project environment, change to the repository root, and repeat the dependency installation using `python -m pip`.
 
+**`No module named numpy.char` in Colab:** the kernel may still hold NumPy code loaded before a package change. Pull the latest repository, install its updated requirements, then choose Runtime → Restart session and rerun setup, Drive mounting and path preparation in order. Python 3.13 now selects NumPy 2.2.6/MONAI 1.5.1; do not force NumPy 1.26 onto Python 3.13.
+
 **NumPy binary incompatibility or an upstream installer failure:** pull the latest source and start with a fresh virtual environment. The initial MedSAM dependency pin had an incompatible installer; the current pin fixes that path. Avoid mixing this environment with an existing research environment.
 
 **CUDA is unavailable:** CPU-only installs and Macs should use `--device cpu`. For NVIDIA, check the driver and chosen PyTorch wheel. Do not run the GPU commands until the availability check returns `True`.

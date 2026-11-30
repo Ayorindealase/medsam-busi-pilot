@@ -43,7 +43,7 @@ Dataset_BUSI_with_GT/
 
 ## Local commands
 
-Use Python 3.10–3.12 and a matching PyTorch/torchvision installation; the notebook retains Colab's CUDA pair. Other dependencies and the MedSAM source revision are pinned in `requirements-colab.txt`.
+Use Python 3.10–3.13 and a matching PyTorch/torchvision installation; the notebook retains Colab's CUDA pair. Other dependencies and the MedSAM source revision are pinned in `requirements-colab.txt`. Python 3.13 selects NumPy 2.2.6 and MONAI 1.5.1; older Python selects NumPy 1.26.4 and MONAI 1.4.0. After installing or repairing packages in Colab, restart the session and rerun setup before importing the project.
 
 ```bash
 python -m pip install -r requirements-colab.txt

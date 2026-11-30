@@ -5,12 +5,21 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        include:
+          - python: "3.11"
+            torch: "2.5.1"
+            torchvision: "0.20.1"
+          - python: "3.13"
+            torch: "2.6.0"
+            torchvision: "0.21.0"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
-      - run: pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cpu
+          python-version: ${{ matrix.python }}
+      - run: pip install torch==${{ matrix.torch }} torchvision==${{ matrix.torchvision }} --index-url https://download.pytorch.org/whl/cpu
       - run: pip install -r requirements-colab.txt
       - run: python -m pip check
       - run: python -m pytest -q
