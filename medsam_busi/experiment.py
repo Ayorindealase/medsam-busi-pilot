@@ -180,6 +180,6 @@ def compare(baseline_path, tuned_path, output):
         raise ValueError("Expected baseline first and fine-tuned report second")
     result = {"baseline": a["summary"], "fine_tuned": b["summary"],
               "paired_change": paired_comparison(a["per_image"], b["per_image"]),
-              "limitation": "Image bootstrap; patient dependence is unknown. GT boxes are oracle prompts."}
+              "limitation": a.get("limitation", "Image bootstrap; patient dependence is unknown. GT boxes are oracle prompts.")}
     write_json(output, result)
     return result

@@ -27,6 +27,14 @@ def main():
         if command == "evaluate":
             p.add_argument("--decoder")
             p.add_argument("--split", choices=["val", "test"], default="test")
+    p = commands.add_parser("predict", help="Run pretrained or tuned MedSAM on a new CSV sample set")
+    for name in ("root", "samples", "checkpoint", "output"):
+        p.add_argument("--" + name, required=True)
+    p.add_argument("--device", default="cuda")
+    p.add_argument("--decoder")
+    p.add_argument("--training-manifest")
+    p.add_argument("--exclude-manifest", action="append")
+    p.add_argument("--oracle-boxes", action="store_true")
     p = commands.add_parser("compare")
     p.add_argument("--baseline-path", required=True)
     p.add_argument("--tuned-path", required=True)
@@ -37,6 +45,9 @@ def main():
         args["destination"] = args.pop("output")
         result = prepare(**args)
         print(json.dumps({"size": result["size"], "seed": result["seed"]}))
+    elif command == "predict":
+        from .predict import predict
+        predict(**args)
     else:
         from .experiment import cache_embeddings, train, evaluate, compare
         {"cache": cache_embeddings, "train": train, "evaluate": evaluate, "compare": compare}[command](**args)

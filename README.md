@@ -10,6 +10,8 @@ Read the [project overview](docs/PROJECT_OVERVIEW.md) for a first-person explana
 
 Follow the [team testing guide](docs/TEAM_TESTING_GUIDE.md) for Windows, macOS and Linux setup, software-only checks, the full BUSI workflow, troubleshooting and reporting results.
 
+To test pretrained MedSAM or a saved decoder on a different sample set, use the new [`predict` workflow](docs/NEW_SAMPLES.md). It accepts an image/box CSV, optional reference masks, checks decoder provenance and exact-pixel overlap, and saves predictions, visual previews and annotated-sample Dice/IoU. The Colab notebook includes an optional section for this workflow.
+
 ## Start in Colab
 
 Open the [pilot notebook in Colab](https://colab.research.google.com/github/Ayorindealase/medsam-busi-pilot/blob/main/notebooks/BUSI_MedSAM_Pilot.ipynb). Select a GPU runtime (a T4 is the intended starting point). Run the notebook from the top; its setup cell clones this repository into `/content/medsam-busi-pilot` when needed. A source ZIP upload fallback is also available. The notebook includes this setup option, Drive mounting, file checks, tests, preparation, caching, training, paired evaluation, previews, and result export.
